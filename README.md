@@ -2,6 +2,8 @@
 
 Alternativa leve ao Blitz (~30 MB de RAM em vez de ~1 GB). Usa só APIs oficiais da Riot.
 
+<p align="center"><img src="docs/screenshot.png" alt="Janela do LolLeve com a build do Aatrox no topo" width="520"></p>
+
 - **Aceita a partida** automaticamente.
 - Quando você **trava o campeão**, importa:
   - **Runas** (página "LolLeve: Campeão"),
